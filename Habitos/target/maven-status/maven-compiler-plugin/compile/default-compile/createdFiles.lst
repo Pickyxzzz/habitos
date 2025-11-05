@@ -1,0 +1,5 @@
+com/info/Habitos/controller/HabitosController.class
+com/info/Habitos/HabitosApplication.class
+com/info/Habitos/model/Habitos.class
+com/info/Habitos/repository/HabitosRepository.class
+com/info/Habitos/service/HabitosService.class
