@@ -1,5 +1,9 @@
 /home/info2025/NetBeansProjects/Habitos/src/main/java/com/info/Habitos/HabitosApplication.java
 /home/info2025/NetBeansProjects/Habitos/src/main/java/com/info/Habitos/controller/HabitosController.java
+/home/info2025/NetBeansProjects/Habitos/src/main/java/com/info/Habitos/controller/HabitosDiariosController.java
 /home/info2025/NetBeansProjects/Habitos/src/main/java/com/info/Habitos/model/Habitos.java
+/home/info2025/NetBeansProjects/Habitos/src/main/java/com/info/Habitos/model/HabitosDiarios.java
+/home/info2025/NetBeansProjects/Habitos/src/main/java/com/info/Habitos/repository/HabitosDiariosRepository.java
 /home/info2025/NetBeansProjects/Habitos/src/main/java/com/info/Habitos/repository/HabitosRepository.java
+/home/info2025/NetBeansProjects/Habitos/src/main/java/com/info/Habitos/service/HabitosDiariosService.java
 /home/info2025/NetBeansProjects/Habitos/src/main/java/com/info/Habitos/service/HabitosService.java
